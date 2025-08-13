@@ -177,14 +177,14 @@ export default function RollDice({ playerName, onLogout }) {
       }}
     >
       {/* Header */}
-      <Paper
-        elevation={6}
-        sx={{
-          p: 2,
-          mb: 3,
-          bgcolor: "#CABA9C",
-        }}
-      >
+<Paper
+  elevation={6}
+  sx={{
+    p: 2,
+    mb: 3,
+    bgcolor: "#CABA9C",
+  }}
+>
         <Stack
           direction={{ xs: "column", sm: "row" }}
           spacing={2}
